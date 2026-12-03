@@ -1,0 +1,18 @@
+[package]
+name = "pizarra-rt"
+version = "0.1.0"
+edition = "2021"
+description = "Servicio en tiempo real de la pizarra colaborativa (WebSocket)"
+
+[dependencies]
+axum = { version = "0.8", features = ["ws"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hmac = "0.12"
+sha2 = "0.10"
+base64 = "0.22"
+futures-util = "0.3"
+
+[dev-dependencies]
+tokio-tungstenite = "0.26"
