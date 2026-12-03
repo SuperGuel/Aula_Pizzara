@@ -1,4 +1,4 @@
-# Aula Sync
+# Aula Pizarra
 
 Un aula virtual sencilla para practicar: un profesor crea grupos y clases, los alumnos se unen con un código, y durante la clase todos ven una **pizarra compartida en tiempo real**.
 
